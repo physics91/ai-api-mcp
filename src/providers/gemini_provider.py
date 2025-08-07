@@ -1,6 +1,5 @@
 from typing import List, AsyncGenerator, Optional
 import google.generativeai as genai
-import asyncio
 
 from .base import AIProviderBase
 from ..models import ChatMessage, ChatResponse, ModelInfo, AIProvider
@@ -101,9 +100,7 @@ class GeminiProvider(AIProviderBase):
             if stream:
                 return self._stream_chat(gemini_model, gemini_messages, model)
             else:
-                # Run synchronous method in thread pool
-                response = await asyncio.to_thread(
-                    gemini_model.generate_content,
+                response = await gemini_model.generate_content_async(
                     gemini_messages
                 )
 
@@ -179,14 +176,12 @@ class GeminiProvider(AIProviderBase):
     ) -> AsyncGenerator[str, None]:
         """Stream chat responses"""
         try:
-            # Run synchronous streaming in thread pool
-            response = await asyncio.to_thread(
-                model.generate_content,
+            response = await model.generate_content_async(
                 messages,
                 stream=True
             )
             
-            for chunk in response:
+            async for chunk in response:
                 if chunk.text:
                     yield chunk.text
                     
