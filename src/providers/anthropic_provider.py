@@ -10,6 +10,12 @@ class AnthropicProvider(AIProviderBase):
     
     MODELS = {
         # Claude 4 Models (Latest Generation)
+        "claude-opus-4-1-20250805": {
+            "name": "Claude Opus 4.1",
+            "context_window": 200000,
+            "max_output_tokens": 32000,
+            "features": ["chat", "code", "vision", "analysis", "extended_thinking", "multilingual"]
+        },
         "claude-opus-4-20250514": {
             "name": "Claude Opus 4",
             "context_window": 200000,

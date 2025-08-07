@@ -91,19 +91,19 @@ class OpenAIProvider(AIProviderBase):
             "name": "o1",
             "context_window": 200000,
             "max_output_tokens": 100000,
-            "features": ["chat", "code", "reasoning", "advanced_reasoning"]
+            "features": ["chat", "code", "reasoning", "advanced_reasoning", "deprecated"]
         },
         "o1-mini": {
             "name": "o1-mini",
             "context_window": 128000,
             "max_output_tokens": 65536,
-            "features": ["chat", "code", "reasoning", "advanced_reasoning"]
+            "features": ["chat", "code", "reasoning", "advanced_reasoning", "deprecated"]
         },
         "o1-pro": {
             "name": "o1-pro",
             "context_window": 200000,
             "max_output_tokens": 100000,
-            "features": ["chat", "code", "reasoning", "advanced_reasoning", "deep_thinking"]
+            "features": ["chat", "code", "reasoning", "advanced_reasoning", "deep_thinking", "deprecated"]
         },
         
         # Older GPT Models
@@ -111,19 +111,19 @@ class OpenAIProvider(AIProviderBase):
             "name": "GPT-4 Turbo",
             "context_window": 128000,
             "max_output_tokens": 4096,
-            "features": ["chat", "code", "vision", "json_mode"]
+            "features": ["chat", "code", "vision", "json_mode", "deprecated"]
         },
         "gpt-4": {
             "name": "GPT-4",
             "context_window": 8192,
             "max_output_tokens": 4096,
-            "features": ["chat", "code", "vision"]
+            "features": ["chat", "code", "vision", "deprecated"]
         },
         "gpt-3.5-turbo": {
             "name": "GPT-3.5 Turbo",
             "context_window": 16385,
             "max_output_tokens": 4096,
-            "features": ["chat", "code", "fast"]
+            "features": ["chat", "code", "fast", "deprecated"]
         }
     }
     

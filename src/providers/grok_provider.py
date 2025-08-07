@@ -50,6 +50,12 @@ class GrokProvider(AIProviderBase):
             "context_window": 32768,
             "max_output_tokens": 8192,
             "features": ["chat", "code", "reasoning", "vision", "function_calling", "structured_outputs"]
+        },
+        "grok-2-image-1212": {
+            "name": "Grok 2 Image",
+            "context_window": 32768,
+            "max_output_tokens": 8192,
+            "features": ["image_generation"]
         }
     }
     

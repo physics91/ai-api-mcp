@@ -13,33 +13,39 @@ class GeminiProvider(AIProviderBase):
         # Gemini 2.5 Series (Latest with Thinking)
         "gemini-2.5-pro": {
             "name": "Gemini 2.5 Pro",
-            "context_window": 2000000,
-            "max_output_tokens": 8192,
+            "context_window": 1048576,
+            "max_output_tokens": 65536,
             "features": ["chat", "code", "vision", "audio", "video", "thinking", "multimodal"]
         },
         "gemini-2.5-flash": {
             "name": "Gemini 2.5 Flash",
-            "context_window": 1000000,
-            "max_output_tokens": 8192,
+            "context_window": 1048576,
+            "max_output_tokens": 65536,
             "features": ["chat", "code", "vision", "audio", "video", "thinking", "fast", "multimodal"]
         },
-        "gemini-2.5-flash-lite-preview-06-17": {
+        "gemini-2.5-flash-lite": {
             "name": "Gemini 2.5 Flash Lite",
-            "context_window": 1000000,
-            "max_output_tokens": 8192,
+            "context_window": 1048576,
+            "max_output_tokens": 65536,
             "features": ["chat", "code", "vision", "audio", "video", "ultra_fast", "cost_effective", "multimodal"]
+        },
+        "gemini-live-2.5-flash-preview": {
+            "name": "Gemini 2.5 Flash Live",
+            "context_window": 1048576,
+            "max_output_tokens": 8192,
+            "features": ["chat", "audio", "video", "realtime", "fast", "multimodal"]
         },
         
         # Gemini 2.0 Series
         "gemini-2.0-flash": {
             "name": "Gemini 2.0 Flash",
-            "context_window": 1000000,
+            "context_window": 1048576,
             "max_output_tokens": 8192,
             "features": ["chat", "code", "vision", "audio", "video", "realtime", "fast", "multimodal"]
         },
         "gemini-2.0-flash-lite": {
             "name": "Gemini 2.0 Flash Lite",
-            "context_window": 1000000,
+            "context_window": 1048576,
             "max_output_tokens": 8192,
             "features": ["chat", "code", "vision", "audio", "video", "cost_effective", "fast", "multimodal"]
         },
@@ -47,19 +53,19 @@ class GeminiProvider(AIProviderBase):
         # Gemini 1.5 Series (Deprecated)
         "gemini-1.5-flash": {
             "name": "Gemini 1.5 Flash",
-            "context_window": 1000000,
+            "context_window": 1048576,
             "max_output_tokens": 8192,
             "features": ["chat", "code", "vision", "audio", "video", "fast", "multimodal", "deprecated"]
         },
         "gemini-1.5-flash-8b": {
             "name": "Gemini 1.5 Flash 8B",
-            "context_window": 1000000,
+            "context_window": 1048576,
             "max_output_tokens": 8192,
             "features": ["chat", "code", "vision", "audio", "video", "high_volume", "multimodal", "deprecated"]
         },
         "gemini-1.5-pro": {
             "name": "Gemini 1.5 Pro",
-            "context_window": 2000000,
+            "context_window": 2097152,
             "max_output_tokens": 8192,
             "features": ["chat", "code", "vision", "audio", "video", "complex_reasoning", "multimodal", "deprecated"]
         }
